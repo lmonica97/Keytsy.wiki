@@ -23,6 +23,7 @@
 | category_id  | integer       | not null, unique, indexed |
 | product_name | string        | not null                  |
 | buyer_id     | string        | not null, unique, indexed |
+| price        | integer       | not null                  |
 
 - buyer_id indexed, unique: true
 - seller_id indexed, unique: true
