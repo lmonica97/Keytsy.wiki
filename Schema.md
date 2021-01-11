@@ -72,7 +72,7 @@
 |   updated_at  |    datetime   |          not null         |
 | favproduct_id |    datetime   | not null, unique, indexed |
 
--favoritee_id indexed, unique:true
--favproduct_id indexed, unique:true
+- favoritee_id indexed, unique:true
+- favproduct_id indexed, unique:true
 
 
