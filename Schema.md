@@ -51,7 +51,9 @@
 | updated_at |   datetime    |          not null         |
 |  quantity  |    integer    |          not null         |
 | item_id    |    integer    | not null, unique, indexed |
+| seller_id  |    integer    | not null, unique, indexed |
 
+- seller_id indexed, unique: true
 - shopee_id indexed, unique: true
 - item_id indexed, unique: true
 
