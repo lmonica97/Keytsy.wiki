@@ -10,6 +10,7 @@
 | updated_at | datetime      | not null                  |
 
 - email indexed, unique: true
+- session_token, unique: true
 
 ## **Product**
 |  **Column**  | **Data Type** |        **Details**        |
