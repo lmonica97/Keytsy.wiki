@@ -4,4 +4,4 @@ Keytsy is an Etsy clone and will be the key website to those who love the handma
 ## The Design Documents:
 - [x] [MVP LIST](https://github.com/lmonica97/Keytsy/wiki/MVP-List)
 - [x] [SCHEMA](https://github.com/lmonica97/Keytsy/wiki/Schema)
-- [x] [SAMPLE STATE]
+- [x] [SAMPLE STATE](https://github.com/lmonica97/Keytsy/wiki/Sample-State)
