@@ -84,6 +84,10 @@
               itemPrice: 10.99,
             },
         },
+        ui: {
+          loading: true/false,
+          modal: true/false,
+        },
         errors: {
             login: ["Incorrect email and/or password! Please try again."],
             productForm: ["Please make sure there is nothing empty!"],
