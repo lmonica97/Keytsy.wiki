@@ -1,3 +1,6 @@
+### ` GET `
++ `GET / ` - `StaticPagesController#root`
+
 ### ` Users `
 + ` GET /api/users ` - Presents User profile page with displayed name, and items they have for sale if they have items for sale.
 + ` POST /api/users ` - User sign up page!
