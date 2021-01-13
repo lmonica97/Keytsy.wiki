@@ -5,10 +5,12 @@
 - Users will be able to sign up if they do not have an existing account.
 - Users can have the demo experience.
 
-### 3. Product Listings (Due 01/23/2021, 2 days)
+### 3. Product Listings (CRUD) (Due 01/23/2021, 2 days)
 - Users will be presented with the a landing page with products listed along with their pricing.
 - Users will be presented with a sidebar of different types of product categories. 
 - Each product will have its own description when clicked on.
+- Sellers will be able to add products to their page.
+- Sellers can also edit existing product's attributes and remove them completely from their store.
 
 ### 4. Shopping Cart (Due 01/25/2021, 2 days)
 - Users must be logged in before being able to add items to cart.
