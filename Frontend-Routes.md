@@ -14,12 +14,15 @@ This will be rendered on every page:
 * ` /signup ` 
     * ` /SessionForm `
 * ` /products `
+   * ` ProductsContainer `
    * ProductIndex
    * ` /products/:productId `
       * ProductShow
 * ` /cart/:id `
+   * ` CartContainer `
    * CartShow
 * ` /products/:productId/reviews `
+   * `ReviewContainer`
    * ReviewIndex
 * `/products/:productId/reviews/new `
    * ReviewForm 
