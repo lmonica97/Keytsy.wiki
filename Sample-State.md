@@ -4,7 +4,7 @@
         user: {
             1: {
               id: 1,
-              first_name: "Monica",
+              name: "Monica",
               email: "lmonica97@ymail.com",
               favorites: [5, 17],
               shoppingCart: [1, 2],
