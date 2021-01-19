@@ -1,33 +1,30 @@
 This will be rendered on every page: 
 * ` Root`
    * `App `
-      * ` NavBar ` 
+      * `Main Page`
+      * `Footer`
+         * ` NavBar ` 
          * ` Cart `
-         * `Sign In / Sign Up `
+         * `Sign In` If there is no current user else: `Log Out`
          * `SearchBar `
-            * `Main Page `
-               * ` Footer `
 ---------------------------------------------------------------------------------------------
 * ` / ` 
+    * `App`
 * ` /login `
     * ` /SessionForm `
 * ` /signup ` 
     * ` /SessionForm `
-* ` /products `
+* ` /category/:categoryId/products `
    * ` ProductsContainer `
    * ProductIndex
-   * ` /products/:productId `
+   * ` /category/:categoryId/products/:productId `
       * ProductShow
-* ` /cart/:id `
+      * `ReviewContainer`
+* ` /cart `
    * ` CartContainer `
    * CartShow
-* ` /products/:productId/reviews `
-   * `ReviewContainer`
-   * ReviewIndex
-* `/products/:productId/reviews/new `
-   * ReviewForm 
-* `/products/:productId/reviews/:reviewId `
-   * ReviewShow 
+
+
 
 
 
