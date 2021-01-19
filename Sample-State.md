@@ -7,7 +7,6 @@
               name: "Monica",
               email: "lmonica97@ymail.com",
               favorites: [5, 17],
-              shoppingCart: [1, 2],
               review: [1, 23],      
             },
         },
@@ -38,9 +37,10 @@
               id: 1,
               productName: "Artisan Rose KeyCap",
               sellerId: 15,
-              price: 20,
               description: "A keycap with rose inside, housed in resin.",
               categoryId: 10,
+              reviews: [1, 3, 4],
+              rating: 4.5,
             },
             30: {
               id: 30,
@@ -48,6 +48,8 @@
               sellerId: 20,
               description: "A warm scarf made of high quality cotton to keep you warm during the winder days",
               categoryId: 3,
+              reviews: [5, 1, 2],
+              rating: 5,
             },
         },
         review: {
