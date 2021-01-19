@@ -4,9 +4,9 @@ This will be rendered on every page:
       * `Main Page`
       * `Footer`
          * ` NavBar ` 
-         * ` Cart `
-         * `Sign In` If there is no current user else: `Log Out`
-         * `SearchBar `
+            * ` Cart `
+            * `Sign In` If there is no current user else: `Log Out`
+            * `SearchBar `
 ---------------------------------------------------------------------------------------------
 * ` / ` 
     * `App`
