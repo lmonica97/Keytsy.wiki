@@ -18,9 +18,9 @@
 NOTE: I am planning on not allowing users to add/edit/delete categories and leaving them to be embedded to my backend.
 
 ### ` Review `
-+ `GET /api/products/:product_id/reviews` - Display of all the reviews for that specific product.
-+ `PATCH /api/produts/:product_id/reviews/:review_id ` - User editing their own existing review for that specific product.
-+ `POST /api/products/:product_id/reviews` - User is writing a review for that specific product.
++ `GET /api/categories/:category_id/products/:product_id/reviews` - Display of all the reviews for that specific product.
++ `PATCH /api/categories/:category_id/products/:product_id/reviews/:review_id ` - User editing their own existing review for that specific product.
++ `POST /api/categories/:category_id/products/:product_id/reviews` - User is writing a review for that specific product.
 
 NOTE: review does not include a GET because it would be nested with products and will be rendered with products. 
 
