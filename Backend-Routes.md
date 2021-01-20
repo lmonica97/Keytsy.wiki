@@ -22,7 +22,7 @@ NOTE: I am planning on not allowing users to add/edit/delete categories and leav
 + `PATCH /api/categories/:category_id/products/:product_id/reviews/:review_id ` - User editing their own existing review for that specific product.
 + `POST /api/categories/:category_id/products/:product_id/reviews` - User is writing a review for that specific product.
 
-NOTE: review does not include a GET because it would be nested with products and will be rendered with products. 
+NOTE: review does not include a GET (show) and will be rendered with product's show page
 
 ### ` Shopping Cart `
 + `GET /api/cart ` - Displays everything that is currently in cart.
