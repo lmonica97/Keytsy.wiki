@@ -15,7 +15,7 @@
 ## `Product`
 |  **Column**  | **Data Type** |        **Details**        |
 |:------------:|:-------------:|:-------------------------:|
-| product_id   |    integer    |          not null         |
+| id   |    integer    |          not null         |
 |  created_at  |   datetime    |          not null         |
 |  updated_at  |   datetime    |          not null         |
 |  description |     string    |          not null         |
@@ -32,7 +32,7 @@
 ## `Review`
 |  **Column**  | **Data Type** |        **Details**        |
 |:------------:|:-------------:|:-------------------------:|
-| review_id    |    integer    |          not null         |
+| id    |    integer    |          not null         |
 |  created_at  |   datetime    |          not null         |
 |  updated_at  |   datetime    |          not null         |
 |  comment     |     string    |          not null         |
@@ -44,7 +44,7 @@
 ## `Shopping Cart`
 | **Column** | **Data Type** |        **Details**        |
 |:----------:|:-------------:|:-------------------------:|
-|  cart_id   |    integer    |          not null         |
+| id   |    integer    |          not null         |
 |  shopee_id |    integer    | not null, unique, indexed |
 | created_at |   datetime    |          not null         |
 | updated_at |   datetime    |          not null         |
@@ -57,7 +57,7 @@
 ## `Category`
 |   **Column**  | **Data Type** | **Details** |
 |:-------------:|:-------------:|:-----------:|
-|   category_id |    integer    |   not null  |
+|   id |    integer    |   not null  |
 | category_name |     string    |   not null  |
 |   created_at  |    datetime   |   not null  |
 |   updated_at  |    datetime   |   not null  |
@@ -66,7 +66,7 @@
 ## `Favorites`
 |   **Column**  | **Data Type** |        **Details**        |
 |:-------------:|:-------------:|:-------------------------:|
-|   fav_id      |    integer    |          not null         |
+|   id      |    integer    |          not null         |
 |  favoritee_id |    integer    | not null, unique, indexed |
 |   created_at  |    datetime   |          not null         |
 |   updated_at  |    datetime   |          not null         |
