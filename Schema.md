@@ -27,6 +27,7 @@
 - index on: `seller_id, unique: true`
 - index on: `category_id, unique: true`
 - index on: `price`
+- index on: `product_name`
 
 ## `Review`
 |  **Column**  | **Data Type** |        **Details**        |
@@ -36,9 +37,11 @@
 | ` updated_at ` |   datetime    |          not null         |
 |`  comment  `   |     string    |          not null         |
 |  `product_id`  |  integer      | not null, unique, indexed |
+|  `rating`      | integer       | not null, unique, indexed |
 
 - index on: `product_id, unique: true`
 - index on: `comment`
+- index on: `rating`
 
 ## `Cart`
 | **Column** | **Data Type** |        **Details**        |
