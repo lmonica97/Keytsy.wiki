@@ -54,9 +54,11 @@
 |` created_at` |   datetime    |          not null         |
 |` updated_at `|   datetime    |          not null         |
 |  `quantity`  |    integer    |          not null         |
+| `product_id` | integer       | not null, unique, indexed |
 
 - index on: `user_id, unique: true`
 - index on: `quantity, indexed`
+- index on: `product_id, unique: true`
 
 
 ## `Category`
