@@ -17,6 +17,8 @@ This will be rendered on every page:
    * ` /products/:productId `
       * ProductShow
       * `ReviewContainer`
+* ` /products/{searchInput} `
+   * SearchProducts
 * ` /cart `
    * ` CartContainer `
    * CartShow
