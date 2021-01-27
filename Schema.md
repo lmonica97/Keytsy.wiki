@@ -39,8 +39,10 @@
 |`  comment  `   |     string    |          not null         |
 |  `product_id`  |  integer      | not null, unique, indexed |
 |  `rating`      | integer       | not null, unique, indexed |
+| `reviewer_id`  | integer       | not null, unique, indexed |
 
 - index on: `product_id, unique: true`
+- index on: `reviewer_id, unique: true`
 - index on: `comment`
 - index on: `rating`
 
