@@ -12,7 +12,7 @@
 + ` DELETE /api/session ` - User log-out.
 
 ### ` Product ` 
-+ `GET /api/products ` - Display of all products 
++ `GET /api/products ` - Display of all products in DB
 + `GET /api/products/{search_input} ` - Display products that match what was searched.  
 + `GET /api/categories/:category_id/products ` - Displays all the products for that specific category.
 + `GET /api/categories/:category_id/products/:id` - Display the product with that specific ID.
