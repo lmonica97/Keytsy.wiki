@@ -46,7 +46,7 @@
 - index on: `comment`
 - index on: `rating`
 
-## `CartItems`
+## `CartItem`
 | **Column** | **Data Type** |        **Details**        |
 |:----------:|:-------------:|:-------------------------:|
 |` id  `       |    integer    |          not null         |
