@@ -1,4 +1,4 @@
-## `Users Table`
+## `User`
 | **Column** | **Data Type** | **Details**               |
 |------------|---------------|---------------------------|
 | `id`         | integer       | not null                  |
@@ -19,13 +19,14 @@
 | ` created_at` |   datetime    |          not null         |
 | ` updated_at`  |   datetime    |          not null         |
 |  `description` |     string    |          not null         |
-|    `seller_id `|    integer    | not null, unique, indexed |
+|  `seller_id `|    integer    | not null, unique, indexed |
 |` category_id ` | integer       | not null, unique, indexed |
 |` product_name` | string        | not null                  |
 | `price `       | integer       | not null                  |
 
 - index on: `seller_id, unique: true`
 - index on: `category_id, unique: true`
+- index on: `price`
 
 ## `Review`
 |  **Column**  | **Data Type** |        **Details**        |
@@ -39,7 +40,7 @@
 - index on: `product_id, unique: true`
 - index on: `comment`
 
-## `Shopping Cart`
+## `Cart`
 | **Column** | **Data Type** |        **Details**        |
 |:----------:|:-------------:|:-------------------------:|
 |` id  `       |    integer    |          not null         |
@@ -63,7 +64,7 @@
 NOTE: There will be no subcategories.
 - index on: `category_name`
 
-## `Favorites`
+## `Favorite`
 |   **Column**  | **Data Type** |        **Details**        |
 |:-------------:|:-------------:|:-------------------------:|
 |   `id`      |    integer    |          not null         |
@@ -74,6 +75,7 @@ NOTE: There will be no subcategories.
 
 - index on: `favuser_id, unique:true`
 - index on: `favproduct_id, unique: true`
+- `favuser_id` will refer to `user` and `favproduct_id` will refer to `product`
 
 
 
