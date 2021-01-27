@@ -55,15 +55,15 @@
         review: {
             1: {
               id: 1,
-              revproductId: 2,
-              reviewerId: 1,
+              product_id: 2,
+              reviewer_id: 1,
               comment: "This product was life changing!! Would definitely recommend",
               rating: 5,
             },
             23: {
               id: 23,
-              revproductId: 4,
-              reviewerId: 1,
+              product_id: 4,
+              reviewer_id: 1,
               comment: "This item isnt as it is described as..",
               rating: 1,
             },
@@ -71,19 +71,13 @@
         shoppingCart: {
             1: {
               id: 1,
-              itemId: 2,
+              productId: 2,
               quantity: 1,
-              shopeeId: 1,
-              sellerId: 30,
-              itemPrice: 4.99,
             },
             2: {
               id: 2,
-              itemId: 5,
+              productId: 5,
               quantity: 2,
-              shopeeId: 1,
-              sellerId: 30,
-              itemPrice: 10.99,
             },
         },
         ui: {
