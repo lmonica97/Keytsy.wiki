@@ -9,8 +9,8 @@
 | `created_at` | datetime      | not null                  |
 | `updated_at` | datetime      | not null                  |
 
-- indexed on: `email, unique: true`
-- indexed on: `session_token, unique: true`
+- index on: `email, unique: true`
+- index on: `session_token, unique: true`
 
 ## `Product`
 |  **Column**  | **Data Type** |        **Details**        |
@@ -24,8 +24,8 @@
 |` product_name` | string        | not null                  |
 | `price `       | integer       | not null                  |
 
-- indexed on: `seller_id, unique: true`
-- indexed on: `category_id, unique: true`
+- index on: `seller_id, unique: true`
+- index on: `category_id, unique: true`
 
 ## `Review`
 |  **Column**  | **Data Type** |        **Details**        |
@@ -36,8 +36,8 @@
 |`  comment  `   |     string    |          not null         |
 |  `product_id`  |  integer      | not null, unique, indexed |
 
-- indexed on: `product_id, unique: true`
-- indexed on: `comment`
+- index on: `product_id, unique: true`
+- index on: `comment`
 
 ## `Shopping Cart`
 | **Column** | **Data Type** |        **Details**        |
@@ -48,8 +48,8 @@
 |` updated_at `|   datetime    |          not null         |
 |  `quantity`  |    integer    |          not null         |
 
-- indexed on: `user_id, unique: true`
-- indexed on: `quantity, indexed`
+- index on: `user_id, unique: true`
+- index on: `quantity, indexed`
 
 
 ## `Category`
@@ -61,18 +61,19 @@
 |   `updated_at`  |    datetime   |   not null  |
 
 NOTE: There will be no subcategories.
-- indexed on: `category_name`
-
+- index on: `category_name`
 
 ## `Favorites`
 |   **Column**  | **Data Type** |        **Details**        |
 |:-------------:|:-------------:|:-------------------------:|
 |   `id`      |    integer    |          not null         |
-|  `user_id` |    integer    | not null, unique, indexed |
+|  `favuser_id` |    integer    | not null, unique, indexed |
 |   `created_at`  |    datetime   |          not null         |
 |   `updated_at ` |    datetime   |          not null         |
+|  `favproduct_id`| integer      | not null, unique, indexed |
 
-- indexed on: `user_id, unique:true`
+- index on: `favuser_id, unique:true`
+- index on: `favproduct_id, unique: true`
 
 
 
