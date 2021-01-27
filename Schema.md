@@ -57,7 +57,7 @@
 |:-------------:|:-------------:|:-----------:|
 |   `id`          |    integer    |   not null  |
 | `category_name` |     string    |   not null  |
-|   `reated_at`  |    datetime   |   not null  |
+|   `created_at`  |    datetime   |   not null  |
 |   `updated_at`  |    datetime   |   not null  |
 
 NOTE: There will be no subcategories.
