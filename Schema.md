@@ -11,6 +11,7 @@
 
 - index on: `email, unique: true`
 - index on: `session_token, unique: true`
+- index on: `name`
 
 ## `Product`
 |  **Column**  | **Data Type** |        **Details**        |
