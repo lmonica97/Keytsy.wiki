@@ -1,23 +1,20 @@
 This will be rendered on every page: 
 * ` Root`
    * `App `
-      * `Main Page`
+      * ` NavBar ` 
+        * ` Cart `
+        * `Sign In` modal --If there is no current user else: `Log Out`
+        * `SearchBar `
       * `Footer`
-         * ` NavBar ` 
-            * ` Cart `
-            * `Sign In` If there is no current user else: `Log Out`
-            * `SearchBar `
+         
 ---------------------------------------------------------------------------------------------
 * ` / ` 
-    * `App`
-* ` /login `
-    * ` /SessionForm `
-* ` /signup ` 
-    * ` /SessionForm `
+    * Will display the following in order: `NavBar` components, Recommended products from shops(`Splash Page`), Highlighted Products(also `Splash Page`), 
+     and the `Footer`. 
 * ` /category/:categoryId/products `
    * ` ProductsContainer `
    * ProductIndex
-   * ` /category/:categoryId/products/:productId `
+   * ` /products/:productId `
       * ProductShow
       * `ReviewContainer`
 * ` /cart `
