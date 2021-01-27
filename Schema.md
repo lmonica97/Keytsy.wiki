@@ -1,78 +1,78 @@
 ## `Users Table`
 | **Column** | **Data Type** | **Details**               |
 |------------|---------------|---------------------------|
-| id         | integer       | not null                  |
-| name | string        | not null                  |
-| email      | string        | not null, indexed, unique | 
-| password_digest | string   | not null                  |
-| session_token | string     | not null, unique, indexed |
-| created_at | datetime      | not null                  |
-| updated_at | datetime      | not null                  |
+| `id`         | integer       | not null                  |
+| `name` | string        | not null                  |
+| `email`     | string        | not null, indexed, unique | 
+| `password_digest` | string   | not null                  |
+| `session_token` | string     | not null, unique, indexed |
+| `created_at` | datetime      | not null                  |
+| `updated_at` | datetime      | not null                  |
 
-- email indexed, unique: true
-- session_token indexed, unique: true
+- indexed on: `email, unique: true`
+- indexed on: `session_token, unique: true`
 
 ## `Product`
 |  **Column**  | **Data Type** |        **Details**        |
 |:------------:|:-------------:|:-------------------------:|
-| id   |    integer    |          not null         |
-|  created_at  |   datetime    |          not null         |
-|  updated_at  |   datetime    |          not null         |
-|  description |     string    |          not null         |
-|    seller_id |    integer    | not null, unique, indexed |
-| category_id  | integer       | not null, unique, indexed |
-| product_name | string        | not null                  |
-| price        | integer       | not null                  |
-| review_id    | integer       | not null, unique, indexed |
+| `id `          |    integer    |          not null         |
+| ` created_at` |   datetime    |          not null         |
+| ` updated_at`  |   datetime    |          not null         |
+|  `description` |     string    |          not null         |
+|    `seller_id `|    integer    | not null, unique, indexed |
+|` category_id ` | integer       | not null, unique, indexed |
+|` product_name` | string        | not null                  |
+| `price `       | integer       | not null                  |
 
-- review_id indexed, unique: true
-- seller_id indexed, unique: true
-- category_id indexed, unique: true
+- indexed on: `seller_id, unique: true`
+- indexed on: `category_id, unique: true`
 
 ## `Review`
 |  **Column**  | **Data Type** |        **Details**        |
 |:------------:|:-------------:|:-------------------------:|
-| id    |    integer    |          not null         |
-|  created_at  |   datetime    |          not null         |
-|  updated_at  |   datetime    |          not null         |
-|  comment     |     string    |          not null         |
-|  reviewer_id |    integer    | not null, unique, indexed |
-| rating       | integer       | not null                  |
+| `id `          |    integer    |          not null         |
+|  `created_at`  |   datetime    |          not null         |
+| ` updated_at ` |   datetime    |          not null         |
+|`  comment  `   |     string    |          not null         |
+|  `product_id`  |  integer      | not null, unique, indexed |
 
-- reviewer_id indexed, unique: true
+- indexed on: `product_id, unique: true`
+- indexed on: `comment`
 
 ## `Shopping Cart`
 | **Column** | **Data Type** |        **Details**        |
 |:----------:|:-------------:|:-------------------------:|
-| id   |    integer    |          not null         |
-|  shopee_id |    integer    | not null, unique, indexed |
-| created_at |   datetime    |          not null         |
-| updated_at |   datetime    |          not null         |
-|  quantity  |    integer    |          not null         |
-| item_id    |    integer    | not null, unique, indexed |
+|` id  `       |    integer    |          not null         |
+|  `user_id`   |    integer    | not null, unique, indexed |
+|` created_at` |   datetime    |          not null         |
+|` updated_at `|   datetime    |          not null         |
+|  `quantity`  |    integer    |          not null         |
 
-- shopee_id indexed, unique: true
-- item_id indexed, unique: true
+- indexed on: `user_id, unique: true`
+- indexed on: `quantity, indexed`
+
 
 ## `Category`
 |   **Column**  | **Data Type** | **Details** |
 |:-------------:|:-------------:|:-----------:|
-|   id |    integer    |   not null  |
-| category_name |     string    |   not null  |
-|   created_at  |    datetime   |   not null  |
-|   updated_at  |    datetime   |   not null  |
+|   `id`          |    integer    |   not null  |
+| `category_name` |     string    |   not null  |
+|   `reated_at`  |    datetime   |   not null  |
+|   `updated_at`  |    datetime   |   not null  |
+
+NOTE: There will be no subcategories.
+- indexed on: `category_name`
 
 
 ## `Favorites`
 |   **Column**  | **Data Type** |        **Details**        |
 |:-------------:|:-------------:|:-------------------------:|
-|   id      |    integer    |          not null         |
-|  favoritee_id |    integer    | not null, unique, indexed |
-|   created_at  |    datetime   |          not null         |
-|   updated_at  |    datetime   |          not null         |
-| favproduct_id |    datetime   | not null, unique, indexed |
+|   `id`      |    integer    |          not null         |
+|  `user_id` |    integer    | not null, unique, indexed |
+|   `created_at`  |    datetime   |          not null         |
+|   `updated_at ` |    datetime   |          not null         |
 
-- favoritee_id indexed, unique:true
-- favproduct_id indexed, unique:true
+- indexed on: `user_id, unique:true`
+
 
 
